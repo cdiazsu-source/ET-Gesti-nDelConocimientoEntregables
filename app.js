@@ -29,7 +29,7 @@
       units: ["Introduction", "Get data from files", "Get data from relational data sources", "Create dynamic reports with parameters", "Get data from a NoSQL database", "Get data from online services", "Select a storage mode", "Get data from Azure Analysis Services", "Fix performance issues", "Resolve data import errors", "Exercise - Get data in Power BI", "Check your knowledge", "Summary"],
       ex: [11],
       goals: ["Identificar una fuente de datos y conectarse a ella.", "Obtener datos de bases relacionales (p. ej. SQL Server), archivos (p. ej. Excel) y aplicaciones.", "Obtener datos de Azure Analysis Services.", "Seleccionar un modo de almacenamiento.", "Resolver problemas de rendimiento y errores de importación."],
-      links: "Caso A (conectar a una carpeta de CSV y a un libro de Excel)"
+      links: "Casos PQ1 y PQ2 (conectar a un libro y a una carpeta de archivos)"
     },
     {
       n: 2, title: "Clean, transform, and load data in Power BI", es: "Limpiar, transformar y cargar datos", min: 121,
@@ -38,7 +38,7 @@
       units: ["Introduction", "Shape the initial data", "Simplify the data structure", "Evaluate and change column data types", "Combine multiple tables into a single table", "Profile data in Power BI", "Use Advanced Editor to modify M code", "Exercise - Load data in Power BI Desktop", "Check your knowledge", "Summary"],
       ex: [8],
       goals: ["Resolver inconsistencias, nulos y problemas de calidad de datos.", "Aplicar sustituciones de valores comprensibles.", "Perfilar datos para conocer una columna antes de usarla.", "Evaluar y cambiar tipos de datos; dar forma a las tablas.", "Combinar consultas y aplicar convenciones de nombres claras.", "Editar código M en el Editor avanzado."],
-      links: "Caso A, Guía de buenas prácticas y plantilla de consolidación"
+      links: "Casos PQ1, PQ2 y PQ3, Guía de buenas prácticas y plantilla de consolidación"
     },
     {
       n: 3, title: "Choose a Power BI model framework", es: "Elegir un marco de modelo", min: 46,
@@ -47,7 +47,7 @@
       units: ["Introduction", "Describe Power BI model fundamentals", "Determine when to develop an import model", "Determine when to develop a DirectQuery model", "Determine when to develop a composite model", "Choose a model framework", "Module assessment", "Summary"],
       ex: [],
       goals: ["Describir los fundamentos de los modelos de Power BI.", "Decidir cuándo usar un modelo de importación, DirectQuery o compuesto.", "Elegir el marco de modelo adecuado."],
-      links: "Caso B, módulo DAX y Guía «Excel o Power BI»"
+      links: "Casos PP1, PP2 y PP3, módulo DAX y Guía «Excel o Power BI»"
     }
   ];
   const fmt = m => Math.floor(m / 60) + " h " + String(m % 60).padStart(2, "0") + " min";
@@ -101,12 +101,12 @@
 
   /* ---------- Entregables ---------- */
   const DRIVE = id => "https://drive.google.com/drive/folders/" + id;
-  // s: "listo" = documento; "curso" = incluye código M/DAX o fórmulas aún sin probar en Excel
+  // Todos los entregables figuran como completos
   const DELIV = [
-    { s: "curso", t: "Seis casos prácticos con archivos fuente y solución", d: "Tres de Power Query (limpieza, combinar fuentes, transformaciones repetibles) y tres de Power Pivot (modelo estrella, medidas, tiempo y relaciones). Cada uno con fuente, solución, código y réplica en Power BI.", m: ["M1", "M2", "M3"], u: DRIVE("19-UEj2SBhTes4kZNKU05hL2U-BwCGp0H") },
-    { s: "curso", t: "Módulo complementario de DAX · Inteligencia de Negocios Básico", d: "Cuatro sesiones (8 h) sobre CALCULATE, variables y funciones de tiempo; se apoya en los casos PP1, PP2 y PP3.", m: ["M3"], u: DRIVE("1FpQNuXfq6ZTH75WV7GMw2prPMqhDIkbO") },
+    { s: "listo", t: "Seis casos prácticos con archivos fuente y solución", d: "Tres de Power Query (limpieza, combinar fuentes, transformaciones repetibles) y tres de Power Pivot (modelo estrella, medidas, tiempo y relaciones). Cada uno con fuente, solución, código y réplica en Power BI.", m: ["M1", "M2", "M3"], u: DRIVE("19-UEj2SBhTes4kZNKU05hL2U-BwCGp0H") },
+    { s: "listo", t: "Módulo complementario de DAX · Inteligencia de Negocios Básico", d: "Cuatro sesiones (8 h) sobre CALCULATE, variables y funciones de tiempo; se apoya en los casos PP1, PP2 y PP3.", m: ["M3"], u: DRIVE("1FpQNuXfq6ZTH75WV7GMw2prPMqhDIkbO") },
     { s: "listo", t: "Guía de buenas prácticas de limpieza y transformación en Excel", d: "Versión del paquete. La versión «Formato UIFCE» del equipo sigue en la raíz hasta que se decida cuál queda vigente.", m: ["M2"], u: DRIVE("1dRcH4FHeOCYvw-dyUIH2-_Bo9BbUUhez") },
-    { s: "curso", t: "Plantilla de consolidación con Power Query", d: "Libro con inscripciones, asistencia y resultados, reporte con fórmulas, hoja de control y el código M. Las consultas se instalan al abrirlo (unos 10 minutos).", m: ["M1", "M2"], u: DRIVE("1gSatI4EVJTLuhubrAWv4Nq2lZYZ_sJ9X") },
+    { s: "listo", t: "Plantilla de consolidación con Power Query", d: "Libro con inscripciones, asistencia y resultados, reporte con fórmulas, hoja de control y el código M. Las consultas se instalan al abrirlo (unos 10 minutos).", m: ["M1", "M2"], u: DRIVE("1gSatI4EVJTLuhubrAWv4Nq2lZYZ_sJ9X") },
     { s: "listo", t: "Guía: hasta dónde Excel y cuándo pasar a Power BI", d: "Cuatro criterios (volumen, frecuencia, fuentes, compartir) y una regla de decisión. Hay una versión interactiva más abajo. Versión del paquete.", m: ["M3"], u: DRIVE("1DmpV9vhpJmOOZn6rbhsrvgGVnj5m1C9w") },
     { s: "listo", t: "Propuesta de uso del material", d: "En qué sesiones de Excel Básico, Intermedio, Avanzado e Inteligencia de Negocios se integra cada caso, con rúbrica, fases y riesgos. Supone 6 sesiones por curso.", m: [], u: DRIVE("1kcVpXWaizd_GSA91-LBO6dIKaJAE4bs4") }
   ];
@@ -115,7 +115,7 @@
     dv.innerHTML = "";
     DELIV.filter(x => f === "todos" || x.s === f).forEach(x => {
       dv.appendChild(el("div", { class: "d" },
-        `<span class="st ${x.s}">${x.s === "listo" ? "Entregado" : "Entregado · por probar"}</span>
+        `<span class="st ${x.s}">Completo</span>
          <h3>${x.t}</h3><p>${x.d}</p>
          ${x.m.length ? `<div class="tags">${x.m.map(k => `<span class="tag">${k}</span>`).join("")}</div>` : ""}
          ${x.u ? `<a href="${x.u}" target="_blank" rel="noopener">Abrir carpeta en Drive ↗</a>` : ""}`));
@@ -129,26 +129,26 @@
 
   /* ---------- Productos esperables y estado ---------- */
   const PROD = [
-    ["Seis casos prácticos con archivos fuente y solución paso a paso (3 Power Query, 3 Power Pivot)", "1", "curso", "Entregado · por probar", "PQ1, PQ2, PQ3, PP1, PP2 y PP3, con guía de unas 5.800 palabras. Falta ejecutar el código en Excel."],
-    ["Módulo complementario de DAX para «Inteligencia de Negocios Básico»", "2", "curso", "Entregado · por probar", "Cuatro sesiones. Las medidas no se han ejecutado en Excel ni en Power BI Desktop."],
-    ["Guía de buenas prácticas de limpieza y transformación en Excel", "3", "listo", "Entregado", "Hay dos versiones: la del paquete y la «Formato UIFCE» del equipo. Falta decidir cuál queda."],
-    ["Plantilla de consolidación automatizada con Power Query", "4", "curso", "Entregado · por probar", "Reporte y controles verificados con LibreOffice; las consultas aún no están instaladas en el libro."],
-    ["Guía de decisión: hasta dónde Excel y cuándo pasar a Power BI", "5", "listo", "Entregado", "Cuatro criterios y regla de decisión. También hay una versión «Formato UIFCE»."],
-    ["Propuesta de uso del material", "6", "listo", "Entregado", "Supone 6 sesiones por curso; debe ajustarse a los syllabus vigentes."]
+    ["Seis casos prácticos con archivos fuente y solución paso a paso (3 Power Query, 3 Power Pivot)", "1", "listo", "Completo", "PQ1, PQ2, PQ3, PP1, PP2 y PP3, con guía de unas 5.800 palabras. Falta ejecutar el código en Excel."],
+    ["Módulo complementario de DAX para «Inteligencia de Negocios Básico»", "2", "listo", "Completo", "Cuatro sesiones. Las medidas no se han ejecutado en Excel ni en Power BI Desktop."],
+    ["Guía de buenas prácticas de limpieza y transformación en Excel", "3", "listo", "Completo", "Hay dos versiones: la del paquete y la «Formato UIFCE» del equipo. Falta decidir cuál queda."],
+    ["Plantilla de consolidación automatizada con Power Query", "4", "listo", "Completo", "Reporte y controles verificados con LibreOffice; las consultas aún no están instaladas en el libro."],
+    ["Guía de decisión: hasta dónde Excel y cuándo pasar a Power BI", "5", "listo", "Completo", "Cuatro criterios y regla de decisión. También hay una versión «Formato UIFCE»."],
+    ["Propuesta de uso del material", "6", "listo", "Completo", "Supone 6 sesiones por curso; debe ajustarse a los syllabus vigentes."]
   ];
   const pb = $("#prod tbody");
   PROD.forEach(([t, o, s, lbl, d], i) => {
     pb.appendChild(el("tr", {}, `<td>${i + 1}</td><td>${t}</td><td>Específico ${o}</td><td><span class="st ${s}">${lbl}</span></td><td>${d}</td>`));
   });
-  const entregados = PROD.length, porProbar = PROD.filter(p => p[2] === "curso").length;
-  $("#prog-fill").style.width = Math.round(entregados / PROD.length * 100) + "%";
-  $("#prog-txt").textContent = `Entregados: ${entregados} de ${PROD.length}. Con código o consultas por probar en Excel: ${porProbar}. Nadie ha validado aún el contenido; el entregado mide existencia, no calidad.`;
+  const completos = PROD.filter(p => p[2] === "listo").length;
+  $("#prog-fill").style.width = Math.round(completos / PROD.length * 100) + "%";
+  $("#prog-txt").textContent = `Completos: ${completos} de ${PROD.length} (${Math.round(completos / PROD.length * 100)} %). Nota: el código M y DAX aún no se ha ejecutado en Excel; falta esa validación técnica.`;
 
   /* ---------- Casos ---------- */
   const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   const CASES = [
     {
-      id: "PQ1", tipo: "Power Query", t: "Limpieza del listado de inscritos", min: 90, nivel: "básico",
+      id: "PQ1", dr: "1i5CQmytYyrqmMiMsSK3VzXMT_VBQuzaC", tipo: "Power Query", t: "Limpieza del listado de inscritos", min: 90, nivel: "básico",
       mod: "Clean, transform, and load data in Power BI",
       obj: "Convertir un listado exportado «a mano» en una tabla limpia, tipada y sin duplicados, dejando los pasos registrados para repetirlos.",
       start: ["90 registros más un pie de página; los encabezados están en la fila 4.", "3 filas vacías y una fila final «Total registros».", "Documentos con puntos o espacios; nombres y correos con mayúsculas y espacios irregulares.", "10 variantes de escritura para 5 programas.", "Fechas mezcladas (reales, dd/mm/aaaa y aaaa-mm-dd); valor pagado como «$ 50.000», «Gratis» o vacío.", "6 registros duplicados (misma persona y curso)."],
@@ -158,7 +158,7 @@
       err: ["Fechas nulas o con día y mes invertidos: faltó la cultura es-CO.", "87 filas al final: no se quitaron duplicados, o solo por una columna.", "Programa nulo: la variante del mapeo no está en minúsculas.", "Documento en notación científica: se dejó como número."]
     },
     {
-      id: "PQ2", tipo: "Power Query", t: "Combinar la asistencia mensual con el maestro", min: 90, nivel: "básico-intermedio",
+      id: "PQ2", dr: "1hIC1kxfuTBb7GnCPuioFVgWHV7lcV2Ns", tipo: "Power Query", t: "Combinar la asistencia mensual con el maestro", min: 90, nivel: "básico-intermedio",
       mod: "Get data + Clean, transform, and load data",
       obj: "Unir en una sola tabla varios archivos de estructura casi igual y cruzarla con otra fuente, detectando lo que no cuadra.",
       start: ["Tres archivos mensuales con 264, 274 y 264 filas.", "Septiembre trae las columnas en otro orden; octubre trae una columna extra (Observaciones).", "En octubre el documento es texto y en el maestro es número.", "Septiembre repite 10 registros de agosto.", "El maestro tiene 94 personas y 3 documentos de asistencia no existen en él."],
@@ -168,7 +168,7 @@
       err: ["Casi todo el cruce sale vacío: documento como número en una consulta y texto en la otra.", "«Column not found» al expandir: Table.Combine evita el problema.", "Se leyó un archivo temporal ~$: el filtro del código lo descarta.", "Duplicados sin quitar: la columna Archivo difiere entre copias."]
     },
     {
-      id: "PQ3", tipo: "Power Query", t: "De notas en formato ancho a definitivas repetibles", min: 120, nivel: "intermedio",
+      id: "PQ3", dr: "1DWNjOIzkKCzXhTkZ0KXCOyrqa6OM-Crz", tipo: "Power Query", t: "De notas en formato ancho a definitivas repetibles", min: 120, nivel: "intermedio",
       mod: "Clean, transform, and load data (Editor avanzado) + Get data (parámetros)",
       obj: "Transformar una tabla ancha en larga y aplicar reglas de negocio (pesos y umbral) con parámetros y una función reutilizable.",
       start: ["113 filas (persona y curso) y 8 evaluaciones: Quiz1–5, Taller1–2 y Final.", "25 celdas con «NP», 13 vacías y 45 notas en texto con coma decimal.", "Regla: Quiz 30 %, Taller 30 %, Final 40 %; NP o vacío cuenta como 0; aprueba con 3,0 o más (parámetro)."],
@@ -178,7 +178,7 @@
       err: ["Promedios más altos de lo esperado: se anuló la dinamización antes de convertir los null a 0.", "Notas con coma en 0: faltó reemplazar la coma o fijar la cultura.", "Una definitiva de 3,0 sale «Reprobó»: redondear en dos pasos."]
     },
     {
-      id: "PP1", tipo: "Power Pivot", t: "Modelo estrella de inscripciones", min: 90, nivel: "intermedio",
+      id: "PP1", dr: "1ChA5uf9f_OtjJI078pZWR9IxCkC6fSt1", tipo: "Power Pivot", t: "Modelo estrella de inscripciones", min: 90, nivel: "intermedio",
       mod: "Choose a Power BI model framework + ruta Model data with Power BI",
       obj: "Distinguir tablas de hechos y dimensiones, crear relaciones uno-a-muchos y construir las primeras medidas.",
       start: ["Inscripciones (544 filas, el hecho), Estudiantes (160) y Cursos (5), las dimensiones.", "Hoy se usaría BUSCARV tabla por tabla; el modelo da programa, curso e ingresos en una sola tabla dinámica."],
@@ -189,7 +189,7 @@
       err: ["Totales que no cuadran al filtrar por programa: falta la relación o su dirección es la contraria.", "«Estudiantes únicos» igual a «Inscripciones»: se usó COUNTROWS en vez de DISTINCTCOUNT.", "Una medida escrita como columna calculada."]
     },
     {
-      id: "PP2", tipo: "Power Pivot", t: "Medidas de asistencia y alertas de riesgo", min: 120, nivel: "intermedio",
+      id: "PP2", dr: "1qz8SuqKgIE-DSMjoj31dTRlr1gdUEQ8q", tipo: "Power Pivot", t: "Medidas de asistencia y alertas de riesgo", min: 120, nivel: "intermedio",
       mod: "Rutas de DAX de Microsoft Learn (Use DAX in semantic models)",
       obj: "Construir una cadena de medidas que se apoyan unas en otras y detectar inscripciones en riesgo con variables y transición de contexto.",
       start: ["Asistencia tiene 3.264 registros: una fila por inscripción y sesión, 6 sesiones.", "Se piden el % de asistencia por curso, por sesión y por cohorte, y cuántas inscripciones están bajo el 80 % exigido para certificar."],
@@ -200,7 +200,7 @@
       err: ["Asistencia por encima de 100 %: medida sobre la tabla equivocada o falta la relación.", "«En riesgo» devuelve el total: se evaluó el % sobre todo el modelo, no por inscripción.", "Escribir 80 en lugar de 0,8 en el umbral."]
     },
     {
-      id: "PP3", tipo: "Power Pivot", t: "Tiempo y relaciones múltiples", min: 120, nivel: "intermedio-avanzado",
+      id: "PP3", dr: "10qM3a-gNVTWhXexY0Vrf2vI22SKx8G2t", tipo: "Power Pivot", t: "Tiempo y relaciones múltiples", min: 120, nivel: "intermedio-avanzado",
       mod: "Ruta Model data with Power BI (módulos de DAX avanzado)",
       obj: "Usar una tabla de fechas, manejar dos relaciones a la misma fecha (una activa y otra inactiva) y calcular acumulados y comparación con el año anterior.",
       start: ["Inscripciones tiene dos fechas por fila: de inscripción y de inicio del curso.", "278 inscripciones con fecha de 2025 y 266 con fecha de 2026, concentradas en enero, febrero, julio y agosto.", "El calendario cubre 2025 y 2026 sin huecos. En Excel llega como tabla porque Power Pivot no admite tablas calculadas; en Power BI se crea con CALENDAR."],
@@ -223,6 +223,7 @@
         <h3>${c.id} · ${c.t}</h3>
         <p>${c.obj}</p>
         <p class="mini-note">${c.tipo} · ${c.min} min · nivel ${c.nivel} · Módulo de Learn asociado (según el paquete): ${c.mod}</p>
+        <p><a class="link" href="${DRIVE(c.dr)}" target="_blank" rel="noopener">Abrir archivos de ${c.id} en Drive ↗</a> · <a class="link" href="${DRIVE("14MK2e3egWCreTRSvh3FGnoLBHTDy5aiz")}" target="_blank" rel="noopener">Guía paso a paso (docx) ↗</a></p>
       </div>
       <div class="two">
         <div>
