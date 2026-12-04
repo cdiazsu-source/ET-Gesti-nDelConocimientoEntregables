@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preparar datos con Power BI · Explorador del curso</title>
+<meta name="description" content="Exploración de la ruta gratuita de Microsoft Learn «Prepare data for analysis with Power BI» y su relación con los entregables del Grupo 4.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#inicio"><span class="dot" aria-hidden="true"></span>Datos para el análisis</a>
+    <nav aria-label="Secciones">
+      <a href="#marco">Proyecto</a>
+      <a href="#porque">Por qué</a>
+      <a href="#modulos">Módulos</a>
+      <a href="#entregables">Entregables</a>
+      <a href="#casos">Casos</a>
+      <a href="#decision">Excel o Power BI</a>
+    </nav>
+    <button id="theme" class="icon-btn" aria-label="Cambiar tema claro/oscuro" title="Cambiar tema">◐</button>
+  </div>
+</header>
+
+<main id="contenido">
+
+<!-- HERO -->
+<section id="inicio" class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow">Ruta de aprendizaje · Microsoft Learn · Gratuita</p>
+      <h1>Preparar datos para el análisis con Power BI</h1>
+      <p class="lead">Tres módulos para conectar fuentes, limpiar, transformar y perfilar datos con Power Query, y elegir el modelo adecuado. El mismo motor que hay detrás de Power Query y Power Pivot en Excel.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://learn.microsoft.com/en-us/training/paths/prepare-data-power-bi/" target="_blank" rel="noopener">Abrir la ruta en Microsoft Learn ↗</a>
+        <a class="btn" href="#modulos">Explorar los módulos</a>
+      </div>
+    </div>
+    <dl class="facts" aria-label="Datos de la ruta">
+      <div><dt>Módulos</dt><dd id="f-mod">3</dd></div>
+      <div><dt>Duración (suma)</dt><dd id="f-dur">4 h 33 min</dd></div>
+      <div><dt>Unidades</dt><dd id="f-uni">31</dd></div>
+      <div><dt>Nivel</dt><dd>Intermedio</dd></div>
+      <div><dt>Rol</dt><dd>Analista de datos</dd></div>
+      <div><dt>Prerrequisitos</dt><dd>Ninguno</dd></div>
+    </dl>
+  </div>
+  <p class="wrap note">La página oficial no publica una duración total; la cifra es la suma de los tres módulos (106 + 121 + 46 min). La ruta ayuda a preparar la certificación <em>Microsoft Certified: Data Analyst Associate</em>.</p>
+</section>
+
+<!-- MARCO DEL PROYECTO -->
+<section id="marco" class="sec">
+  <div class="wrap">
+    <h2>Marco del proyecto</h2>
+
+    <div class="marco">
+      <article class="card">
+        <h3>Introducción</h3>
+        <p>En los Cursos Libres, la información de inscripciones, asistencia y resultados suele llevarse en listados separados que se unen a mano, con copiar y pegar, fórmulas de búsqueda y correcciones repetidas cada vez que llegan datos nuevos. Ese trabajo consume tiempo y deja espacio para errores, como un duplicado que infla un total.</p>
+        <p>Este proyecto propone material didáctico para enseñar y aplicar una alternativa dentro de Excel: Power Query para preparar y consolidar datos de forma repetible, y Power Pivot para modelarlos y calcular medidas. El curso de apoyo es la ruta gratuita de Microsoft Learn «Prepare data for analysis with Power BI», que reemplaza un curso que pasó a ser de pago.</p>
+      </article>
+
+      <article class="card">
+        <h3>Fundamento</h3>
+        <ul class="bul">
+          <li><b>Un mismo motor.</b> Power Query y el modelo tabular de Power BI son los mismos que usan Power Query y Power Pivot en Excel; lo que se aprende en la ruta se traslada sin pérdida.</li>
+          <li><b>Cobertura pertinente.</b> La ruta cubre conexión a fuentes, limpieza, transformación, perfilado de columnas y tipos de datos, y elección del modelo; es lo que piden los casos.</li>
+          <li><b>Repetibilidad.</b> Power Query registra cada corrección como un paso y la repite al actualizar; el trabajo no se rehace con cada entrega de datos.</li>
+          <li><b>Continuidad hacia Power BI.</b> Un trabajo hecho con Power Query y Power Pivot puede importarse a Power BI Desktop, de modo que el paso a una herramienta mayor no exige empezar de cero.</li>
+          <li><b>Acceso.</b> La ruta es gratuita de forma permanente y no tiene prerrequisitos.</li>
+        </ul>
+      </article>
+    </div>
+
+    <div class="marco objs">
+      <article class="card obj-g">
+        <h3>Objetivo general</h3>
+        <p>Elaborar un conjunto de materiales didácticos y herramientas, apoyado en la ruta de Microsoft Learn «Prepare data for analysis with Power BI», que permita preparar, consolidar y modelar datos en Excel con Power Query y Power Pivot, y decidir cuándo conviene pasar a Power BI.</p>
+      </article>
+      <article class="card">
+        <h3>Objetivos específicos</h3>
+        <ol class="bul num">
+          <li>Desarrollar seis casos prácticos con archivos fuente y solución paso a paso: tres de Power Query (limpieza, combinación de fuentes y transformaciones repetibles) y tres de Power Pivot (modelo de datos, relaciones y medidas).</li>
+          <li>Elaborar un módulo complementario de DAX para el Curso Libre «Inteligencia de Negocios Básico».</li>
+          <li>Establecer una guía de buenas prácticas de limpieza y transformación de datos en Excel.</li>
+          <li>Construir una plantilla de consolidación automatizada en Excel con Power Query que una en un reporte actualizable los listados de inscripciones, asistencia y resultados de los Cursos Libres, con la consulta documentada.</li>
+          <li>Definir una guía de decisión sobre hasta dónde llega Excel y cuándo pasar a Power BI, según volumen, frecuencia de actualización, número de fuentes y necesidad de compartir.</li>
+          <li>Proponer el uso del material: en qué sesiones de los cursos de Excel o de Inteligencia de Negocios se integra cada caso y con qué objetivo pedagógico.</li>
+        </ol>
+      </article>
+    </div>
+
+    <h3 class="mt">Productos esperables y estado</h3>
+    <p class="sub">Estado a 04/12/2026, según el paquete cargado en la carpeta «Grupo 4» de Drive. «Entregado» significa que el documento existe, no que esté revisado ni aprobado.</p>
+    <div class="prog" aria-label="Avance">
+      <div class="prog-bar"><div id="prog-fill"></div></div>
+      <p id="prog-txt" class="mini-note"></p>
+    </div>
+    <div class="scroll">
+      <table class="tbl" id="prod">
+        <thead><tr><th>#</th><th>Producto esperable</th><th>Objetivo</th><th>Estado</th><th>Detalle</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- POR QUÉ -->
+<section id="porque" class="sec alt">
+  <div class="wrap">
+    <h2>Por qué esta ruta</h2>
+    <div class="cols">
+      <div class="card">
+        <h3>Reemplaza un curso de pago</h3>
+        <p>El curso de Macquarie pasó a ser de pago. La ruta oficial de Microsoft es gratuita de forma permanente y cubre lo que piden los entregables: conexión a fuentes, limpieza, transformación, perfilado de columnas y tipos de datos.</p>
+      </div>
+      <div class="card">
+        <h3>Mismo motor que Excel</h3>
+        <p>Power Query y el modelo tabular de Power BI son los mismos que usan Power Query y Power Pivot en Excel. Lo que se aprende se traslada sin pérdida.</p>
+        <table class="mini">
+          <thead><tr><th>En Power BI Desktop</th><th>En Excel</th></tr></thead>
+          <tbody>
+            <tr><td>Transformar datos (Power Query)</td><td>Datos › Obtener y transformar</td></tr>
+            <tr><td>Modelo y relaciones</td><td>Power Pivot › Vista de diagrama</td></tr>
+            <tr><td>Medidas DAX</td><td>Power Pivot › Medidas</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="card">
+        <h3>Importar sin rehacer</h3>
+        <p>Power BI Desktop importa las consultas y el modelo de un libro de Excel (<em>Archivo › Importar › Power Query, Power Pivot, Power View</em>). Excepciones: las jerarquías del modelo no se importan y hay que crearlas de nuevo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MÓDULOS -->
+<section id="modulos" class="sec">
+  <div class="wrap">
+    <h2>Los tres módulos</h2>
+    <p class="sub">Elige un módulo. Las duraciones por unidad no las publica Microsoft.</p>
+
+    <div class="tabs" role="tablist" aria-label="Módulos de la ruta" id="tabs"></div>
+    <div id="panel" class="panel" role="tabpanel" tabindex="0"></div>
+
+    <div class="route" aria-label="Duración relativa de los módulos">
+      <h3>Peso de cada módulo en la ruta</h3>
+      <div id="bar" class="stack"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ENTREGABLES -->
+<section id="entregables" class="sec alt">
+  <div class="wrap">
+    <h2>Entregables y cómo se apoyan en el curso</h2>
+    <p class="sub">Los seis entregables están en la carpeta <strong>Grupo 4</strong> de Drive, ordenados de <code>00</code> a <code>06</code>. El vínculo con los módulos es una propuesta de lectura, no algo que Microsoft declare.</p>
+
+    <div class="filters" role="group" aria-label="Filtrar entregables">
+      <button class="chip on" data-f="todos">Todos</button>
+      <button class="chip" data-f="curso">Con código por probar en Excel</button>
+      <button class="chip" data-f="listo">Documentos</button>
+    </div>
+
+    <div id="deliv" class="deliv"></div>
+
+    <p class="note"><strong>Qué significa «entregado».</strong> El material existe y está en Drive; no está revisado ni aprobado. El código M y DAX se escribió sin Excel ni Power BI a mano, así que falta una validación técnica de media jornada. La plantilla trae datos, reporte y controles, pero sus consultas se instalan al abrirla (unos 10 minutos, desde la hoja <code>Consulta_M</code>). Los dos casos y las dos guías que el equipo ya tenía en Drive (casos de ventas, «Formato UIFCE») siguen en la raíz hasta que se muevan a <code>90_Version_anterior</code> y <code>99_Archivo</code>.</p>
+  </div>
+</section>
+
+<!-- CASOS -->
+<section id="casos" class="sec">
+  <div class="wrap">
+    <h2>Los seis casos prácticos, por dentro</h2>
+    <p class="sub">Un escenario único: la operación de los Cursos Libres (inscripciones, asistencia y resultados). Datos ficticios. Las cifras esperadas se calcularon aparte con Python; <strong>nadie las ha reproducido todavía en Excel</strong>.</p>
+
+    <div class="case-switch" role="tablist" aria-label="Caso práctico" id="case-tabs"></div>
+    <article id="case" class="case" role="tabpanel" tabindex="0"></article>
+  </div>
+</section>
+
+<!-- DECISIÓN -->
+<section id="decision" class="sec alt">
+  <div class="wrap">
+    <h2>¿Hasta dónde Excel y cuándo pasar a Power BI?</h2>
+    <p class="sub">Versión interactiva de la <em>Guía de decisión</em> del grupo. Marca el nivel de cada criterio y aplica la regla.</p>
+
+    <div class="decision">
+      <form id="dform" class="dform" aria-label="Criterios de decisión"></form>
+      <div id="dresult" class="dresult" aria-live="polite"></div>
+    </div>
+
+    <details class="rules">
+      <summary>Regla de decisión (se detiene en la primera que se cumpla)</summary>
+      <ol>
+        <li>Dos o más criterios en C → <b>Power BI</b>.</li>
+        <li>«Necesidad de compartir» en C, aunque sea el único → <b>Power BI</b>.</li>
+        <li>Al menos un criterio en B o C → <b>Excel con Power Query y Power Pivot</b>.</li>
+        <li>Los cuatro en A → <b>Excel</b>.</li>
+      </ol>
+      <p>Las cifras (100.000 filas, 1 millón, 2 a 5 fuentes) son valores de referencia, no límites técnicos. Revisa la decisión cuando cambie el volumen, las fuentes o el número de personas que consultan.</p>
+    </details>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><strong>Fuentes.</strong> Ruta y módulos: Microsoft Learn (consultados el 27/11/2026) — <a href="https://learn.microsoft.com/en-us/training/paths/prepare-data-power-bi/" target="_blank" rel="noopener">ruta</a>, <a href="https://learn.microsoft.com/en-us/training/modules/get-data/" target="_blank" rel="noopener">módulo 1</a>, <a href="https://learn.microsoft.com/en-us/training/modules/clean-data-power-bi/" target="_blank" rel="noopener">módulo 2</a>, <a href="https://learn.microsoft.com/en-us/training/modules/choose-power-bi-model-framework/" target="_blank" rel="noopener">módulo 3</a>. Casos y guías: carpeta «Grupo 4» (documentos de trabajo, pueden cambiar).</p>
+    <p>Sitio estático sin dependencias. Los objetivos de los módulos están parafraseados, no citados.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
